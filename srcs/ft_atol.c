@@ -12,9 +12,9 @@
 
 int	ft_atol(char *str)
 {
-	int	i;
-	int	res;
-	int	sign;
+	int		i;
+	int		sign;
+	long	res;
 
 	if (!str)
 		return (0);
@@ -28,7 +28,6 @@ int	ft_atol(char *str)
 		i++
 	}
 	while (str[i] >= '0' && str[i] <= '9')
-	{
-	
-	}
+		res = res * 10 + (str[i++] - '0');
+	return (res * sign);
 }
