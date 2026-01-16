@@ -1,0 +1,32 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/dminh/42/Milestone_3/temp_philosophers/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+$(NAME)	Makefile	/^$(NAME): $(OBJ)$/;"	t
+%.o	Makefile	/^%.o: %.c$/;"	t
+BIN_DIR	Makefile	/^BIN_DIR := bin\/$/;"	m
+CC	Makefile	/^CC := cc$/;"	m
+CFLAGS	Makefile	/^CFLAGS := -Wall -Wextra -Werror$/;"	m
+INCLUDES	Makefile	/^INCLUDES := includes\/$/;"	m
+NAME	Makefile	/^NAME := philo$/;"	m
+OBJ	Makefile	/^OBJ := $(SRC_DIR:.c=.o)$/;"	m
+PHILOSOPHERS_H	includes/philosophers.h	/^# define PHILOSOPHERS_H$/;"	d
+SRC	Makefile	/^SRC := philosophers.c$/;"	m
+SRC_DIR	Makefile	/^SRC_DIR := $(addprefix srcs\/, $(SRC))$/;"	m
+all	Makefile	/^all: $(NAME)$/;"	t
+clean	Makefile	/^clean:$/;"	t
+counter	srcs/philosophers.c	/^	int				counter;$/;"	m	struct:s_counter	typeref:typename:int	file:
+fclean	Makefile	/^fclean:$/;"	t
+main	srcs/philosophers.c	/^int	main(void)$/;"	f	typeref:typename:int
+mutex	srcs/philosophers.c	/^	pthread_mutex_t	mutex;$/;"	m	struct:s_counter	typeref:typename:pthread_mutex_t	file:
+re	Makefile	/^re:$/;"	t
+s_counter	srcs/philosophers.c	/^typedef struct s_counter$/;"	s	file:
+t_counter	srcs/philosophers.c	/^}		t_counter;$/;"	t	typeref:struct:s_counter	file:
+thread_routine	srcs/philosophers.c	/^void	*thread_routine(void *data)$/;"	f	typeref:typename:void *
